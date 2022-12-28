@@ -26,28 +26,31 @@ Cache Limited memory creates problem in reaching the path of efficient response 
 3) 
 
 **Features and Properties**
-1) Resolves the problem of space 
-2) Efficient fetching of data
+* Resolves the problem of space 
+* Efficient fetching of data
 
-&
+**&**
 
-
+* Min-Heap
+* Hash-Table + Linked-List
 
 
 **Versions and Improvements**
 
-Instead of using a min-heap which takes O(nlogn) , it uses a combination of [doubly-linked lists](https://en.wikipedia.org/wiki/Doubly_linked_list) and [hash table](https://en.wikipedia.org/wiki/Hash_table) to gain a running time complexity of O(1) time strategy for implementing the characteristics of LFU. 
+* Instead of using a min-heap which takes O(nlogn) , it uses a combination of [doubly-linked lists](https://en.wikipedia.org/wiki/Doubly_linked_list) and [hash table](https://en.wikipedia.org/wiki/Hash_table) to gain a running time complexity of O(1) time strategy for implementing the characteristics of LFU. 
+
+* For getting the constant time on retrial and updating , We have to make a compromise with memory utilization(trade-off).
 
 
 **Constraints and Limitations**
 
-1) Fails in some case , not 100% efficient because in some case It will flush the data which user/application wants to use .
+* Fails in some case , not 100% efficient because in some case It will flush the data which user/application wants to use .
 
 
 **Outcome**
 
-1) Fast Response time
-2) 
+* Fast Response time
+
 
   
 
