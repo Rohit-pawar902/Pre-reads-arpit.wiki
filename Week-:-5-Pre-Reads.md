@@ -23,15 +23,15 @@ Cache Limited memory creates problem in reaching the path of efficient response 
 
 1) OS Process Page Replacement
 2) Application with huge cache usage
-3) Imagine an asset cache on a CDN
+3) Imagine an asset cache on a CDN  where the assets are cached based on the usage patterns. So, when users request some images for the web page they are requesting, this CDN will add it to its cache for other users to get it even faster.
 
 **Features and Properties**
-* Resolves the problem of space 
-* Efficient fetching of data
+* Resolves the problem of space limitation in cache.
+* the probability of cache-hit is high compare to other strategy
 
 **&**
-
-* Min-Heap
+* insertion ,updating ,deletion
+* Min-Heap 
 * Hash-Table + Linked-List
 
 
@@ -46,10 +46,14 @@ Cache Limited memory creates problem in reaching the path of efficient response 
 
 * Fails in some case , not 100% efficient because in some case It will flush the data which user/application wants to use .
 
-
 **Outcome**
 
 * Fast Response time
+
+**References**
+
+* https://arpitbhayani.me/blogs/lfu
+* https://ieftimov.com/posts/when-why-least-frequently-used-cache-implementation-golang/
 
 
   
