@@ -3,18 +3,6 @@
 **Least Frequently Used (LFU)**
 For each get call on the element the number of hits is updated. When a put call is made for a new element (and assuming that the max limit is reached) the element with least number of hits, the Least Frequently Used element, is evicted.
 
-* **Problem Statement**
-
-* **Variety of Use Cases**
-
-* **Features and Properties**
-
-* **Versions and Improvements**
-
-* **Constraints and Limitations**
-
-* **Outcome**
-
 **Problem Statement** 
 
 Cache Limited memory creates problem in reaching the path of efficient response time in getting of data. Mainly we use cache as temporary storage and as well for frequently need of same data , & this makes cache-storage full and now no space for new data but there is some data which can exists from long time but no one used it and also its 'TTL' not expired this leads to go for cache eviction strategy.
