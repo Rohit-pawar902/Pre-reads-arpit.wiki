@@ -23,7 +23,7 @@ Cache Limited memory creates problem in reaching the path of efficient response 
 
 1) OS Process Page Replacement
 2) Application with huge cache usage
-3) 
+3) Imagine an asset cache on a CDN
 
 **Features and Properties**
 * Resolves the problem of space 
