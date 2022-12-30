@@ -37,7 +37,7 @@ Cache Limited memory creates problem in reaching the path of efficient response 
 **Outcome**
 
 * Fast Response time 
-* no limitation on storing data.
+* No limitation on storing data.
 
 **References**
 
