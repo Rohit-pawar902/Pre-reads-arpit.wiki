@@ -14,7 +14,7 @@ Cache Limited memory creates problem in reaching the path of efficient response 
 
 **Features and Properties**
 * Resolves the problem of space limitation in cache.
-* the probability of cache-hit is high compare to other strategy
+* The probability of cache-hit is high compare to other strategy
 
 **&**
 * Insertion ,updating ,deletion
