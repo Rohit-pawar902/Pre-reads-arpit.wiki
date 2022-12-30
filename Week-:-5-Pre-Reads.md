@@ -8,17 +8,16 @@ For each get call on the element the number of hits is updated. When a put call 
 Cache Limited memory creates problem in reaching the path of efficient response time in getting of data. Mainly we use cache as temporary storage and as well for frequently need of same data , & this makes cache-storage full and now no space for new data but there is some data which can exists from long time but no one used it and also its 'TTL' not expired this leads to go for cache eviction strategy.
 
 **Variety of Use Cases**
-
-1) OS Process Page Replacement
-2) Application with huge cache usage
-3) Imagine an asset cache on a CDN  where the assets are cached based on the usage patterns. So, when users request some images for the web page they are requesting, this CDN will add it to its cache for other users to get it even faster.
+1) Application with huge cache usage
+2) Imagine an asset cache on a CDN  where the assets are cached based on the usage patterns. So, when users request some images for the web page they are requesting, this CDN will add it to its cache for other users to get it even faster.
+3) OS Process Page Replacement
 
 **Features and Properties**
 * Resolves the problem of space limitation in cache.
 * the probability of cache-hit is high compare to other strategy
 
 **&**
-* insertion ,updating ,deletion
+* Insertion ,updating ,deletion
 * Min-Heap 
 * Hash-Table + Linked-List
 
@@ -33,10 +32,12 @@ Cache Limited memory creates problem in reaching the path of efficient response 
 **Constraints and Limitations**
 
 * Fails in some case , not 100% efficient because in some case It will flush the data which user/application wants to use .
+* Pure LFU based caching not efficient. 
 
 **Outcome**
 
-* Fast Response time
+* Fast Response time 
+* no limitation on storing data.
 
 **References**
 
