@@ -17,6 +17,8 @@ Mapping a large size of data to some value ,and then searching on big set of dat
 3. Generating a value from a text or a list of numbers using a mathematical function
 4. Rolling hash ,Rabin-karp .
 5. consistent hashing . 
+6. MD5, SHA-1, SHA-2 cryptography algorithms
+7. Detection of data compromise
 
 **Features and Properties**
 
