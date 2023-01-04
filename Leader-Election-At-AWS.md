@@ -4,7 +4,9 @@ A leader election algorithm describes how a cluster of nodes without a leader ca
 Sometimes horizontally scaling a system is as simple as spinning up a cluster of nodes and letting each node respond to whatever subset of the incoming requests they receive. At other times, the task at hand requires more precise coordination between the nodes and it’s helpful to have a leader node directing what the follower nodes work on.
 
 **Problem Statement**
-We have master-slave architecture for co-coordinating and managing work assignments b/w nodes . but there is no selection of efficient master according to runtime scenario , also it has problem of spof and the major one is manual intervention needed on failure.   
+We have master-slave architecture for co-coordinating and managing work assignments b/w nodes . but there is no selection of efficient master according to runtime scenario , also it has problem of spof and the major one is manual intervention needed on failure. 
+
+then we came up the idea of dynamic leader and Leader Election, In which we just not pick leader but make an efficient choice for leader.  
 
 **Features and properties**
 
