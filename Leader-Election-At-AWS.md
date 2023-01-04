@@ -30,7 +30,7 @@ Properties/signs to use Leader Election :
 * When the cluster is performing a complex task that requires close collaboration:
 * When the system executes many distributed writes to data and requires good consistency:
 
-**Alternatives **
+**Alternatives** 
 
 Alternatives to leader election are based on the premise that coordination is possible without a dedicated leader node, thus achieving the primary function of leader election with lower implementation complexity.
 
