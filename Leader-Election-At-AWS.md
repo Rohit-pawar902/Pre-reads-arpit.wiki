@@ -60,6 +60,10 @@ Alternatives to leader election are based on the premise that coordination is po
 * single leader is the single point of scaling. 
 
 **Outcome**
+* Fault tolerant
+* scalable 
+
+
 
 
 Refrences
