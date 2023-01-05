@@ -69,3 +69,4 @@ Alternatives to leader election are based on the premise that coordination is po
 Refrences
 * https://igotanoffer.com/blogs/tech/leader-election-system-design-interview#:~:text=A%20leader%20election%20algorithm%20describes,the%20leader%20node%20goes%20down.
 * https://www.enjoyalgorithms.com/blog/leader-election-system-design
+* https://stackoverflow.com/questions/4706959/leader-election-algorithm#:~:text=In%20Master%2Dslave%2C%20the%20normal,the%20machines%20will%20become%20master.
