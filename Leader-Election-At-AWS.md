@@ -8,7 +8,19 @@ We have master-slave architecture for co-coordinating and managing work assignme
 
 then we came up the idea of dynamic leader and Leader Election, In which we just not pick leader but make an efficient choice for leader.  
 
-**Features and properties**
+**Origin : **
+
+* Distributed-system
+* Master-slave
+* Leader-strategy
+* How it works Leader thing and other one node detect leader is down we need to elect election
+* Heart-beat,elect election 
+* sync/async strategy : intro + Problem 
+    async -> can't guarantee both safety(one leader elect only) and liveness (ensuring that every node completes election)   
+    sync -> maintain safety and liveness but practically its not possible(can't be able to synchronise cluster) ,not possible for scale.
+
+
+**Features and properties : **
 
 * Deal with only 1 Node for status of all node.
 * Provides Fault-tolerant behaviour
@@ -23,7 +35,7 @@ Types of Leader Algorithms
 
 &
 
-Properties/signs to use Leader Election : 
+Properties/signs to use Leader Election/Use-case : 
 1. every node has roughly the same nature.
 2. coordination among node needs.
 3. strong consistency in distributed system needs.(because all nodes must be at the same phase like different bank-servers).
@@ -58,6 +70,7 @@ Alternatives to leader election are based on the premise that coordination is po
 * Leader starts making bad decisions.
 * a bad implementation can end up with “split brain” where two leaders try to control at the same time, or no leader is elected and the cluster can’t coordinate.
 * single leader is the single point of scaling. 
+* Hard to maintain consistent nature and implement.
 
 **Outcome**
 * Fault tolerant
