@@ -8,8 +8,7 @@
 * Outcome
 
 **Problem Statement :** 
-
-Mapping a large size of data to some value ,and then searching on big set of data and by comparing each single data is much complexes ,so for solving this problem we intuit with a solution of Hash-function(data-compression-strategy).
+Hashing is used for basically searching we came firstly in array in O(n) - > O(log n) -> O(1) contstant time thats we called hasing and then we store number on direct index ,and then big number problem arises so that's for my hash function comes which contains the manipulation logic to fit the number in array-size k .
 
 **Variety of Use Cases** 
 1. Compression of large size data , easy in searching.
