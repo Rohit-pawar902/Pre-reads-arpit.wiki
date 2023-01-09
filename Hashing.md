@@ -37,6 +37,7 @@ Hashing is used for basically searching we came firstly in array in O(n) - > O(l
 **Outcome**
 * Faster search.
 * fast comparison because of numeric data.
+* key size reduce so less .
 
 
 
