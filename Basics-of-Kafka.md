@@ -62,5 +62,9 @@ Because of those differences from traditional messaging brokers, Kafka can make 
 
 Kafka , Kafka-connect ,Kafka-Streams lib,
 ### References :
-https://www.linkedin.com/pulse/kafkas-origin-story-linkedin-tanvir-ahmed/ 
-https://events19.linuxfoundation.org/wp-content/uploads/2017/12/Apache-Kafka_Bernhard-H_oss_2018.pdf
+* https://www.linkedin.com/pulse/kafkas-origin-story-linkedin-tanvir-ahmed/ 
+* https://events19.linuxfoundation.org/wp-content/uploads/2017/12/Apache-Kafka_Bernhard-H_oss_2018.pdf
+* https://medium.com/analytics-vidhya/kafka-all-you-want-to-know-b9624e496006
+* https://www.educba.com/kafka-version/
+* https://kafka.apache.org/intro
+* https://www.linkedin.com/pulse/how-kafka-so-efficient-tushar-goel/
