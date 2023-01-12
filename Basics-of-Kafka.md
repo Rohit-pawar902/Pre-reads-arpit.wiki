@@ -41,3 +41,5 @@ Because of those differences from traditional messaging brokers, Kafka can make 
 * fault tolerant by distributing partition over cluster and making replicas of partition.
 
 Kafka , Kafka-connect ,Kafka-Streams lib,
+References :
+https://www.linkedin.com/pulse/kafkas-origin-story-linkedin-tanvir-ahmed/ 
