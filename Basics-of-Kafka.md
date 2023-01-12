@@ -4,7 +4,7 @@ Fault tolerant ,message-broker b/w language agnostic app ,order-maintain(for mak
 Kafka is a message queuing system with a couple of twists. It offers low-latency message processing just like a great message queue, along with high availability and fault tolerance, but it brings additional possibilities that simple queuing can't offer.
 Kafka is able to support publish-subscribe ("pub-sub") patterns while also being able to scale out across multiple servers and replay messages. As such, Kafka is a popular event streaming platform with replication, fanout, retention, and routing flexibility. These things matter when you're interested in reactive programming over imperative programming.
 
-### Problem-statement**:
+### Problem-statement:
 low-latency-ingestion of amount of event data and 4scalable data pipeline 
 
 the problem they originally set out to solve was low-latency ingestion of large amounts of event data from the LinkedIn website and infrastructure into a lambda architecture that harnessed Hadoop and real-time event processing systems. 
