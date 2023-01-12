@@ -1,11 +1,12 @@
-# **Definition**:fault tolerant ,message-broker b/w language agnostic app ,order-maintain(for making consistency in messages),message persistent ,Parallelism at consumer level ,(Iterative consumption + pulled ) based approach,offset
+###  Definition
+fault tolerant ,message-broker b/w language agnostic app ,order-maintain(for making consistency in messages),message persistent ,Parallelism at consumer level ,(Iterative consumption + pulled ) based approach,offset
 
-**Problem-statement**:
+### Problem-statement**:
 low-latency-ingestion of amount of event data and 4scalable data pipeline 
 
 the problem they originally set out to solve was low-latency ingestion of large amounts of event data from the LinkedIn website and infrastructure into a lambda architecture that harnessed Hadoop and real-time event processing systems. 
 
-**Origin**
+### Origin
 * Apache Kafka why Kafka?
 Jay Kreps: I thought that since Kafka was a system optimised for
 writing using a writer’s name would make sense. I had taken a lot
@@ -17,21 +18,18 @@ sounded cool for an OS project
 * Go For messaging system?
 Challenges: Sender not available , Sending too much(DoS):poll ,Receiver crash upon processing and for scale each one has to do separately,
 * Queues **vs** Topics / supermarket **vs** television / wait until it's your turn **vs** Choose what you want to receive.
-
-
 * Initially we used brokers(RabbitQueue)(have great delivery guarantees and support things such as transactions, protocol mediation, and message consumption tracking) and batch processing 
-
 * Enterprise jms but it takes much time (and some time a consumer got overwhelm) 
 * so we came up with a real time fast stream solution.
 
-**Intro how**
+### Intro And how Works
 Architecture: producer,broker(topic,partition),consumer
 Terms : 
 * Topic(regular and compact ,& logical cover),
 * Message(key-value),
 * Partition(physical ,Key based groping ,Parallelism unit)
 
-**Features and Properties**
+### Features and Properties
 * Fault-tolerant leader Election.
 * Clustered-working no SPOF.
 * Parallelism up-to (n)no of partition makes high throughput.
@@ -39,25 +37,24 @@ Terms :
 
 **Alternatives**
 
-**Constraints and Limitations**
+### Constraints and Limitations
 * Kafka does not have individual message IDs. Messages are simply addressed by their offset in the log.
 * Kafka also does not track the consumers that a topic has or who has consumed what messages. All of that is left up to the consumers.
 
-**Optimizations:**
+### Optimizations
 Because of those differences from traditional messaging brokers, Kafka can make optimizations.
-
 * It lightens the load by not maintaining any indexes that record what messages it has. There is no random access — consumers just specify offsets and Kafka delivers the messages in order, starting with the offset.
 * There are no deletes. Kafka keeps all parts of the log for the specified time.
 * It can efficiently stream the messages to consumers using kernel-level IO and not buffering the messages in user space.
 * It can leverage the operating system for file page caches and efficient writeback/writethrough to disk.
 
-**Outcome**
+### Outcome
 * auto-scaling-in less hurdle.
 * Low latency data transfer
 * parallelism at a certain level
 * fault tolerant by distributing partition over cluster and making replicas of partition.
 
 Kafka , Kafka-connect ,Kafka-Streams lib,
-References :
+### References :
 https://www.linkedin.com/pulse/kafkas-origin-story-linkedin-tanvir-ahmed/ 
 https://events19.linuxfoundation.org/wp-content/uploads/2017/12/Apache-Kafka_Bernhard-H_oss_2018.pdf
