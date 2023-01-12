@@ -1,4 +1,4 @@
-**Definition**:fault tolerant ,message-broker b/w language agnostic app ,order-maintain(for making consistency in messages),message persistent ,Parallelism at consumer level ,(Iterative consumption + pulled ) based approach,offset
+# **Definition**:fault tolerant ,message-broker b/w language agnostic app ,order-maintain(for making consistency in messages),message persistent ,Parallelism at consumer level ,(Iterative consumption + pulled ) based approach,offset
 
 **Problem-statement**:
 low-latency-ingestion of amount of event data and 4scalable data pipeline 
