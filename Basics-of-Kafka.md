@@ -6,7 +6,14 @@ low-latency-ingestion of amount of event data and 4scalable data pipeline
 the problem they originally set out to solve was low-latency ingestion of large amounts of event data from the LinkedIn website and infrastructure into a lambda architecture that harnessed Hadoop and real-time event processing systems. 
 
 **Origin**
-LinkedIn -> initially we used brokers(RabbitQueue)(have great delivery guarantees and support things such as transactions, protocol mediation, and message consumption tracking) and batch processing ,enterprise jms but it takes much time (and some time a consumer got overwhelm) - > so we came up with a real time fast stream solution.
+Apache Kafka
+* LinkedIn switching from monolith to micro-services (because of higher adoption of user-crowd) 
+* Now its time for making money from Data so need arises for reliable,faster,scaled data-pipeline.
+*We have already   Queues 
+* Initially we used brokers(RabbitQueue)(have great delivery guarantees and support things such as transactions, protocol mediation, and message consumption tracking) and batch processing 
+
+* Enterprise jms but it takes much time (and some time a consumer got overwhelm) 
+* so we came up with a real time fast stream solution.
 
 **Intro how**
 Architecture: producer,broker(topic,partition),consumer
