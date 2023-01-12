@@ -1,4 +1,4 @@
-**Definition**:fault tolerant ,message-broker b/w language agnostic app ,order-maintain(for making consistency in messages),message persistent ,Parallelism at consumer level ,iterative based approach,offset
+**Definition**:fault tolerant ,message-broker b/w language agnostic app ,order-maintain(for making consistency in messages),message persistent ,Parallelism at consumer level ,(Iterative consumption + pulled ) based approach,offset
 
 **Problem-statement**:
 low-latency-ingestion of amount of event data and 4scalable data pipeline 
@@ -6,10 +6,19 @@ low-latency-ingestion of amount of event data and 4scalable data pipeline
 the problem they originally set out to solve was low-latency ingestion of large amounts of event data from the LinkedIn website and infrastructure into a lambda architecture that harnessed Hadoop and real-time event processing systems. 
 
 **Origin**
-Apache Kafka
+* Apache Kafka why Kafka?
+Jay Kreps: I thought that since Kafka was a system optimised for
+writing using a writer’s name would make sense. I had taken a lot
+of lit classes in colleague and liked Franz Kafka. Plus the name
+sounded cool for an OS project
+
 * LinkedIn switching from monolith to micro-services (because of higher adoption of user-crowd) 
 * Now its time for making money from Data so need arises for reliable,faster,scaled data-pipeline.
-*We have already   Queues 
+* Go For messaging system?
+Challenges: Sender not available , Sending too much(DoS) ,Receiver crash upon processing.
+* Queues vs Topics / supermarket vs television / wait until it's your turn vs Choose what you want to receive.
+
+
 * Initially we used brokers(RabbitQueue)(have great delivery guarantees and support things such as transactions, protocol mediation, and message consumption tracking) and batch processing 
 
 * Enterprise jms but it takes much time (and some time a consumer got overwhelm) 
@@ -23,9 +32,10 @@ Terms :
 * Partition(physical ,Key based groping ,Parallelism unit)
 
 **Features and Properties**
-* fault-tolerant leader Election
-* clustered-working no SPOF
-* Parallelism upto no of partition  
+* Fault-tolerant leader Election.
+* Clustered-working no SPOF.
+* Parallelism up-to (n)no of partition makes high throughput.
+* Pulled (no DoS)consumer not gets overwhelm. 
 
 **Alternatives**
 
@@ -50,3 +60,4 @@ Because of those differences from traditional messaging brokers, Kafka can make 
 Kafka , Kafka-connect ,Kafka-Streams lib,
 References :
 https://www.linkedin.com/pulse/kafkas-origin-story-linkedin-tanvir-ahmed/ 
+https://events19.linuxfoundation.org/wp-content/uploads/2017/12/Apache-Kafka_Bernhard-H_oss_2018.pdf
