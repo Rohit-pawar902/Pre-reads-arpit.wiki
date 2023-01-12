@@ -17,13 +17,14 @@ of lit classes in colleague and liked Franz Kafka. Plus the name
 sounded cool for an OS project
 
 * LinkedIn switching from monolith(batch-process) to micro-services (because of higher adoption of user-crowd) 
-* Now its time for making money from Data so need arises for reliable,faster,scaled data-pipeline.
+* batch
+* Now its time for making money from Data so need arises for reliable,faster,scaled data-pipeline ,ML, Business grow by insights .
 * Go For messaging system?
 Challenges: Sender not available , Sending too much(DoS):poll ,Receiver crash upon processing and for scale each one has to do separately,
 * Queues **vs** Topics / supermarket **vs** television / wait until it's your turn **vs** Choose what you want to receive.
-* Initially we used brokers(RabbitQueue)(have great delivery guarantees and support things such as transactions, protocol mediation, and message consumption tracking) and batch processing 
-* Enterprise jms but it takes much time (and some time a consumer got overwhelm) 
-* so we came up with a real time fast stream solution.
+* Initially we used brokers(Rabbit-Queue)(have great delivery guarantees and support things such as transactions, protocol mediation, and message consumption tracking) and batch processing  
+* Poll based approach Queue.(and some time a consumer got overwhelm). 
+* So we came up with a real time fast stream solution called kafka.
 
 ### Intro And how Works
 Architecture: producer,broker(topic,partition),consumer
@@ -37,6 +38,8 @@ Terms :
 * Clustered-working no SPOF.
 * Parallelism up-to (n)no of partition makes high throughput.
 * Pulled (no DoS)consumer not gets overwhelm. 
+* Kafka manages events that are suited for reactive programming.
+* Kafka lets multiple consumers process different logic based on a single message.
 
 **Alternatives**
 
