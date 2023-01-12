@@ -12,11 +12,11 @@ writing using a writer’s name would make sense. I had taken a lot
 of lit classes in colleague and liked Franz Kafka. Plus the name
 sounded cool for an OS project
 
-* LinkedIn switching from monolith to micro-services (because of higher adoption of user-crowd) 
+* LinkedIn switching from monolith(batch-process) to micro-services (because of higher adoption of user-crowd) 
 * Now its time for making money from Data so need arises for reliable,faster,scaled data-pipeline.
 * Go For messaging system?
-Challenges: Sender not available , Sending too much(DoS) ,Receiver crash upon processing.
-* Queues vs Topics / supermarket vs television / wait until it's your turn vs Choose what you want to receive.
+Challenges: Sender not available , Sending too much(DoS):poll ,Receiver crash upon processing and for scale each one has to do separately,
+* Queues **vs** Topics / supermarket **vs** television / wait until it's your turn **vs** Choose what you want to receive.
 
 
 * Initially we used brokers(RabbitQueue)(have great delivery guarantees and support things such as transactions, protocol mediation, and message consumption tracking) and batch processing 
