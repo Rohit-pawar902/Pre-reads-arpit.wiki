@@ -40,6 +40,7 @@ Terms :
 * Pulled (no DoS)consumer not gets overwhelm. 
 * Kafka manages events that are suited for reactive programming.
 * Kafka lets multiple consumers process different logic based on a single message.
+* Disk-access pattern-append-only
 
 **Alternatives**
 
