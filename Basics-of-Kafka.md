@@ -1,6 +1,8 @@
 **Definition**:fault tolerant ,message-broker b/w language agnostic app ,order-maintain(for making consistency in messages),message persistent ,Parallelism at consumer level ,iterative based approach,offset
 
 **Problem-statement**:
+low-latency-ingestion of amount of event data and 4scalable data pipeline 
+
 the problem they originally set out to solve was low-latency ingestion of large amounts of event data from the LinkedIn website and infrastructure into a lambda architecture that harnessed Hadoop and real-time event processing systems. 
 
 **Origin**
