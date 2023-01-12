@@ -11,8 +11,8 @@ the problem they originally set out to solve was low-latency ingestion of large 
 
 ### Origin
 * Apache Kafka why Kafka?
-Jay Kreps: I thought that since Kafka was a system optimised for
-writing using a writer’s name would make sense. I had taken a lot
+Jay Kreps: I thought that since Kafka was a 'system optimised for
+writing'(Disk access pattern-append-only) using a writer’s name would make sense. I had taken a lot
 of lit classes in colleague and liked Franz Kafka. Plus the name
 sounded cool for an OS project
 
