@@ -39,8 +39,8 @@ Terms :
 * Parallelism up-to (n)no of partition makes high throughput.
 * Pulled (no DoS)consumer not gets overwhelm. 
 * Kafka manages events that are suited for reactive programming.
-* Kafka lets multiple consumers process different logic based on a single message.
-* Disk-access pattern-append-only
+* Kafka lets multiple consumers process different logic based on a single message(because its persistent) , like one consumer has to process order ,and one consumer using it for audit purpose.
+* Disk-access pattern-append-only.
 
 **Alternatives**
 
@@ -48,8 +48,8 @@ Terms :
 * Kafka does not have individual message IDs. Messages are simply addressed by their offset in the log.
 * Kafka also does not track the consumers that a topic has or who has consumed what messages. All of that is left up to the consumers.
 
-### Optimizations
-Because of those differences from traditional messaging brokers, Kafka can make optimizations.
+### Optimisations
+Because of those differences from traditional messaging brokers, Kafka can make optimisations.
 * It lightens the load by not maintaining any indexes that record what messages it has. There is no random access — consumers just specify offsets and Kafka delivers the messages in order, starting with the offset.
 * There are no deletes. Kafka keeps all parts of the log for the specified time.
 * It can efficiently stream the messages to consumers using kernel-level IO and not buffering the messages in user space.
