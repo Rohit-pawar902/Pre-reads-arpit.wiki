@@ -32,6 +32,7 @@ Terms :
 * Topic(regular and compact ,& logical cover),
 * Message(key-value),
 * Partition(physical ,Key based groping ,Parallelism unit)
+   * Order is guaranteed within the partition only.
 
 ### Features and Properties
 * Fault-tolerant leader Election.
