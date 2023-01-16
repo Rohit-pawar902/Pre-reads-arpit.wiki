@@ -1,4 +1,5 @@
 **Definition :** A graph is a set of Vertices,Edges and edges might be weighted or unweighted .
+
 **Problem :**
 
 **Origin :**
@@ -22,3 +23,19 @@ When any two vertices are joined by more than one edge, the graph is called a [m
 **Alternative :**
 **Limitations :**
 **Outcome :**
+
+
+ If there is a path linking any two vertices in a graph, that graph is said to be connected.
+ 
+ A path that begins and ends at the same vertex without traversing any edge more than once is called a circuit, or a closed path. A circuit that follows each edge exactly once while visiting every vertex is known as an Eulerian circuit, and the graph is called an Eulerian graph. An Eulerian graph is connected and, in addition, all its vertices have even degree.
+ 
+ Hamiltonian circuit,
+ Knights Tour
+ 
+ 
+ Shows the Kosinberg brige problem with relating into geometry.
+ Topology
+ Bipartite
+  map-colouring problem
+  
+  Among the current interests in graph theory are problems concerning efficient algorithms for finding optimal paths (depending on different criteria) in graphs. Two well-known examples are the Chinese postman problem (the shortest path that visits each edge at least once), which was solved in the 1960s, and the traveling salesman problem (the shortest path that begins and ends at the same vertex and visits each edge exactly once), which continues to attract the attention of many researchers because of its applications in routing data, products, and people. Work on such problems is related to the field of linear programming, which was founded in the mid-20th century by the American mathematician George Dantzig.
