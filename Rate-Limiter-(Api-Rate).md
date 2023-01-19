@@ -14,9 +14,13 @@ Intentional DoS-attacks and web-scraping cause the Api/Server to overwhelm ,and 
 The Word Rate Limiting come from Chemical-kinetics in which they are  interested in knowing the rate at which it generate product  and co-coordinating with chemical product to slow down its rate of generation(rate limiting) and 
 
 And this concepts is already there in CN the form of Rate-limiting in routing-packet-level.
+
 Nimble introduces 
+
 Computer network packet overload on a server it limit by rate limiting
 IP specific packet blocking on routing packets
+
+Tcp level queues 
 
 after that CN it comes on API level ,Public exposing of Api is the reason behind the thinking of Rate Limiter in API.
 
