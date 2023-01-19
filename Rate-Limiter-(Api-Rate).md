@@ -14,7 +14,7 @@ Intentional DoS-attacks and web-scraping cause the Api/Server to overwhelm ,and 
 The Word Rate Limiting come from Chemical-kinetics in which they are  interested in knowing the rate at which it generate product  and co-coordinating with chemical product to slow down its rate of generation(rate limiting) and 
 
 And this concepts is already there in CN the form of Rate-limiting in routing-packet-level.
-
+Nimble introduces 
 Computer network packet overload on a server it limit by rate limiting
 IP specific packet blocking on routing packets
 
@@ -80,3 +80,4 @@ The sliding window approach is the best because it gives you the flexibility to 
 * https://blog.logrocket.com/rate-limiting-node-js/
 * https://builtin.com/software-engineering-perspectives/rate-limiter
 * https://www.enjoyalgorithms.com/blog/throttling-and-rate-limiting
+* https://www.cs.utah.edu/~brent/docs/nimble.sosr21.pdf
