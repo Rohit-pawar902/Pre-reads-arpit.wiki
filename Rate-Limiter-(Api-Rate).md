@@ -1,4 +1,6 @@
 ### Definition :
+Rate limiting would save us from reaching an degraded state by restricting requests and preventing DDos, high cost problem , security outburst.
+ 
 Rate limiting is a defensive technique that limits the number of requests that can reach your API in order to protect it from unintended or malicious overuse. Without rate limiting, you risk resource starvation from load-based denial of service attacks, security failures and increased operational costs. 
 
 Rate limiting protects your APIs from unintended or malicious overuse by limiting the number of requests that can reach your API in a given period of time. Without rate limiting, any user can bombard your server with requests leading to spikes that starve other users.
@@ -9,8 +11,16 @@ Intentional DoS-attacks and web-scraping cause the Api/Server to overwhelm ,and 
 
 ### Origin : 
 
-Public exposing of Api is the reason behind the thinking of Rate Limiter.
-And this concepts is already theory in the form of Rate-limiting in routing-packet-level.
+The Word Rate Limiting come from Chemical-kinetics in which they are  interested in knowing the rate at which it generate product  and co-coordinating with chemical product to slow down its rate of generation(rate limiting) and 
+
+And this concepts is already there in CN the form of Rate-limiting in routing-packet-level.
+
+Computer network packet overload on a server it limit by rate limiting
+IP specific packet blocking on routing packets
+
+after that CN it comes on API level ,Public exposing of Api is the reason behind the thinking of Rate Limiter in API.
+
+And then this term introduced in Api by facing problem of overload of user-request and called in Api rate limiting
 
 
 ### Introduction :
